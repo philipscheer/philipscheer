@@ -1,6 +1,6 @@
 # Hi, I'm Philip Scheer 👋
 
-**Engineering Manager · Solutions Architect** — 20+ years in technology, 10+ leading teams, from code to board.
+**Engineering Manager · Solutions Architect** — 18+ years in technology (since 2008), 10+ leading teams, from code to board.
 Remote-first, based in São Paulo, Brazil. 🇧🇷 · 🇺🇸 · 🇨🇳 teams.
 
 [🌐 Portfolio](https://philipscheer.github.io) · [📄 Resume](https://philipscheer.github.io/en/resume) · [💼 Cases](https://philipscheer.github.io/en/projects) · [🎮 Career Quest](https://philipscheer.github.io/en/play)
@@ -14,14 +14,19 @@ Remote-first, based in São Paulo, Brazil. 🇧🇷 · 🇺🇸 · 🇨🇳 team
 
 | Period | Company | Role | Highlights |
 |---|---|---|---|
-| **2025 – now** | **R10** — real-time sports data (via Grupo OTG) | Engineering & Architecture Lead | Real-time backbone (FastAPI hub, gRPC/Protobuf, Redis pub/sub, Go WebSocket fan-out) scaled **10x: 100K → 1M+ concurrent users**, P99 < 300 ms, **~57% lower operating cost** |
-| 2024 – 2025 | **Crefisa** — financial services (via Avanade · Accenture) | Solutions Architect | Reusable architecture templates (APIs, BFF, EDA, .NET, Python, data pipelines); Kafka / IBM MQ, Redis, JWT core components; Architecture Review Boards and DevOps governance |
-| 2024 | **EMS** — pharma (via Levva) | Solutions Architect | End-to-end ERP integration, modular architecture, GenAI process automation, NLP chatbot on Microsoft Teams, zero-downtime data migration |
-| 2024 – now | **Scheer Tecnologia** | Founder | Independent consultancy: architecture, engineering management, AI & data platforms |
-| 2022 – 2024 | **Dexco (Duratex)** | Senior Technology Manager | Digital technology strategy; **50% faster database queries**; AI chatbot for Sales/HR |
-| 2020 – 2022 | **Dell Technologies** | Design System Manager (remote) | Dell Design System adopted by **800+ teams across 12 companies, 2,000+ products** |
-| 2019 – 2020 | **Restoque S/A** | Technology & Innovation Manager | Led 3 teams (27 people); Flutter app redesign; CI/CD on Rancher, Azure, GCP |
-| 2017 – 2019 | **99 (a DiDi company)** | Principal Software Engineer, Payments & Systems Architecture | Authored the Global Application Architecture; SAP B1 ERP integrations; **18 concurrent projects** with Brazilian tax compliance |
+| **Mar 2024 – now** | **Scheer Tecnologia** | Founder · Solutions Architect & Engineering Manager | Consultancy delivering dedicated project teams and end-to-end solution architecture for enterprise clients |
+| ↳ Aug 2025 – now | **R10 Score** — real-time sports data (via Grupo OTG) | Engineering & Architecture Lead | Real-time backbone (FastAPI hub, gRPC/Protobuf, Redis pub/sub, Go WebSocket fan-out & push) scaled **10x: 100K → 1M+ concurrent users**, P99 < 300 ms, **~57% lower operating cost**; polyglot microservices (Python, Go, Java/WebFlux, NestJS); Next.js and Flutter delivery |
+| Dec 2024 – Jun 2026 | **Avanade** (Accenture) | Architecture Manager | Enterprise architecture standards, ARBs and reusable templates; hybrid cloud (Azure/AWS) and .NET monolith → microservices; Kafka / Event Grid EDA; OAuth2/JWT, Key Vault, LGPD / PCI-DSS / ISO 27001; Azure OpenAI pilots; mentoring architects across LATAM. Client: **Crefisa** (financial services) |
+| Mar 2024 – Dec 2024 | **Levva** | Technology Architect | Client **EMS** (pharma): end-to-end ERP integration, database optimization, GenAI process automation, NLP chatbot on Microsoft Teams, zero-downtime data migration |
+| Jan 2022 – Jan 2024 | **Dexco (Duratex)** | Senior Technology Manager | Digital technology strategy; **50% faster database queries**; systems & infrastructure ownership; AI chatbot for Sales/HR |
+| Jan 2022 – Mar 2023 | **Viva Decora** (Dexco group) | Advisor | Technology advisory while the company was part of Dexco |
+| Jun 2020 – Feb 2022 | **Dell Technologies** | Design System Manager (remote) | Dell Design System adopted by **800+ teams across 12 companies, 2,000+ products**; governance, tooling, roadmap |
+| Apr 2019 – May 2020 | **Restoque S/A** | Technology & Innovation Manager | Led 3 teams (27 people); Design Sprints; Flutter app redesign; CI/CD on Rancher, Azure, GCP; Data Studio dashboards |
+| Aug 2017 – Apr 2019 | **99** (a DiDi company) | Principal Software Engineer, Payments & Systems Architecture · Tech Lead SAP | Authored the Global Application Architecture; SAP B1 integrations (B1if, DI API, add-ons); **18 concurrent projects**; Brazilian fiscal compliance; PL/SQL, Python, Java, HANA |
+| Apr 2015 – Jul 2017 | **Synchro** | Senior J2EE Developer | Oracle E-Business Suite & Retail integrations (ODI, BPEL), SAP Business One; Java EE, PL/SQL, ABAP, HANA; tax solutions |
+| May 2012 – Apr 2015 | **IT Convergence** | IT Consultant | Application servers (JBoss, WebSphere, OA), Java web apps, L3 support, project documentation |
+| Mar 2009 – Jan 2012 | **BR Part / Synchro Solução Fiscal** | Systems Analyst | Fiscal tools (NF-e / CT-e), Java application servers, L3 support and client training |
+| Apr 2008 – Mar 2009 | **Datatex** | Web Developer | Web projects and WordPress plugins (PHP, Python/Django, JavaScript) |
 
 ---
 
